@@ -1,0 +1,30 @@
+@use 'variables';
+
+.header {
+    position: sticky;
+    top: 0;
+    left: 0;
+    z-index: 1;
+    background-image: linear-gradient(variables.$Azul, variables.$Azul2);
+
+    &__container{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    &__logo {
+        height: 70px;
+    }
+
+    &__list {
+        display: flex;
+        gap: 40px;
+        font-size: 25px;
+
+        &__item {
+            list-style: none;
+        }
+    }
+}
+

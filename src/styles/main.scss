@@ -1,0 +1,87 @@
+@use 'variables';
+@use 'hero';
+@use 'sobre';
+@use 'header';
+
+* {
+    box-sizing: border-box;
+    margin: 0 auto;
+    padding: 0 auto;
+    font-family: 'Roboto', sans-serif;
+    color: variables.$corTextPrincipal;
+}
+
+.container {
+    max-width: 1000px;
+    width: 100%;
+    margin: 0 auto;
+
+    @media (max-width: 768px){
+        max-width: 500px;
+    }
+
+    @media (max-width: 1024px){
+        max-width: 750px;
+    }
+}
+
+.title-color {
+    background: linear-gradient(90deg, variables.$Azul, variables.$Azul2);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.title-color-2 {
+    background: linear-gradient(variables.$Azul2, variables.$Roxo);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.title-color-3 {
+    background: linear-gradient(variables.$Laranja, variables.$Azul);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: bold;
+}
+
+.title-color-4 {
+    background: linear-gradient(variables.$Azul, variables.$Roxo);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.button {
+    font-weight: bold;
+    font-size: 60px;
+    text-decoration: none;
+    padding: 24px;
+    border-radius: 10px;
+    transition: all 0.4s ease;
+    background-image: linear-gradient(45deg, variables.$Azul, variables.$Roxo, variables.$Rosa, variables.$Laranja);
+
+    &:hover{
+        transform: scale(1.1);
+        font-size: 65px;
+        box-shadow: 0 0 40px variables.$Azul2;
+    }
+
+    @media (max-width: 768px){
+        font-size: 50px;
+    }
+}
+
+.button-header {
+    font-weight: bold;
+    font-size: 20px;
+    text-decoration: none;
+    padding: 12px;
+    border-radius: 4px;
+    transition: all 0.4s ease;
+    background-image: linear-gradient(45deg, variables.$Azul, variables.$Roxo, variables.$Rosa, variables.$Laranja);
+
+    &:hover{
+        transform: scale(1.1);
+        font-size: 22px;
+        box-shadow: 0 0 40px variables.$Azul2;
+    }
+}

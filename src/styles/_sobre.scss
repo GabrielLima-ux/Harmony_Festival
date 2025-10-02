@@ -1,0 +1,56 @@
+@use 'variables';
+
+.sobre {
+    background-image: linear-gradient(variables.$Azul, variables.$Rosa);
+    padding: 100px 0;
+    
+    .container {
+        display: flex;
+        gap: 60px;
+
+        @media (max-width: 768px){
+            display: block;
+            text-align: center;
+        }
+
+        @media (max-width: 1024px){
+            max-width: 680px;
+            gap: 30px;
+        }
+    }
+
+    &__content {
+        font-size: 20px;
+
+        h2 {
+            margin-bottom: 16px;
+        }
+
+        @media (max-width: 768px){
+            margin-bottom: 40px;
+        }
+    }
+
+    &__image {
+        height: 300px;
+        border-radius: 8px;
+
+        @media (max-width: 1024px){
+            height: 250px;
+        }
+    }
+
+    &--show-ao-vivo {
+        background-image: linear-gradient(variables.$Rosa, variables.$Laranja);
+    }
+
+    &--show-de-talentos {
+        background-image: linear-gradient( variables.$Laranja, variables.$Roxo);
+    }
+
+    &--image-left {
+        .container{
+            flex-direction: row-reverse;
+        }
+    }
+}
